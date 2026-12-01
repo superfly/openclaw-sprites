@@ -27,17 +27,17 @@
     "test:live": "SPRITES_LIVE=1 vitest run --testTimeout 300000 src/live.test.ts"
   },
   "dependencies": {
-    "@fly/sprites": "0.2.4",
+    "@fly/sprites": "0.2.5",
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "@types/ws": "8.18.2",
-    "commander": "15.0.0",
-    "openclaw": "2026.11.3",
+    "commander": "15.1.0",
+    "openclaw": "2026.11.11",
     "typescript": "7.0.2",
-    "vitest": "5.0.5",
-    "ws": "8.22.0"
+    "vitest": "5.1.2",
+    "ws": "8.23.1"
   },
   "peerDependencies": {
     "openclaw": ">=2026.8.1"

@@ -1,5 +1,5 @@
 {
-  "name": "openclaw-sprites",
+  "name": "@flydotio/openclaw-sprites",
   "version": "0.1.0",
   "description": "OpenClaw sandbox backend that runs agent tool execution inside Fly.io Sprites.",
   "license": "Apache-2.0",
@@ -42,6 +42,9 @@
   "peerDependencies": {
     "openclaw": ">=2026.8.1"
   },
+  "publishConfig": {
+    "access": "public"
+  },
   "engines": {
     "node": ">=22.22.3"
   },
@@ -50,12 +53,15 @@
       "./dist/index.js"
     ],
     "install": {
-      "npmSpec": "openclaw-sprites",
+      "npmSpec": "@flydotio/openclaw-sprites",
       "defaultChoice": "npm",
       "minHostVersion": ">=2026.8.1"
     },
     "compat": {
       "pluginApi": ">=2026.8.1"
+    },
+    "build": {
+      "openclawVersion": "2026.11.12"
     }
   }
 }

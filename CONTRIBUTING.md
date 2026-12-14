@@ -252,3 +252,7 @@ keep `openclaw.plugin.json` and the zod schemas in `src/core/config.ts` and
 - Crabbox's Sprites provider ignores caller-supplied lease IDs, which blocks
   using Sprites through OpenClaw's separate cloud-workers feature. That is a
   crabbox change, not a plugin change.
+
+## Releases
+
+See [RELEASING.md](RELEASING.md) for publishing to npm and ClawHub.

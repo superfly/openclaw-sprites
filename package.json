@@ -37,7 +37,7 @@
     "openclaw": "2026.11.12",
     "typescript": "7.0.2",
     "vitest": "5.1.2",
-    "ws": "8.23.1"
+    "ws": "8.23.4"
   },
   "peerDependencies": {
     "openclaw": ">=2026.8.1"
